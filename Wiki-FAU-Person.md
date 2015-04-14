@@ -3,7 +3,7 @@ Das geht so:
 1. Unter Themes/Theme Options/Erweitert: Häckchen deaktivieren (4. von oben)
 1. Neues Plugin unter Plugins installieren.
 
-**Folgendes gilt es zu beachten: **
+**Folgendes gilt es zu beachten:**
 * Wird einmal eine Person oder ein Formular erstellt, wird ein so genannter Slug generiert, ein Schnipsel aus dem Link, der dabei auch generiert wird. Das sieht man unter dem Titel in dem Link (auch Permalink genannt). Dieses Slug ist wichtig für den Shortcode, um einen Ansprechpartner auf einer Seite oder einem Beitrag o. ä. einzubinden. 
 * Wird nun der Name verändert, so ändert sich NICHT der Slug, der ja immer noch wichtig ist ´, um diese Person mit dem geänderten Namen einzubinden. (Ggf muss der Titel gar nicht verändert werden, denn der Name wird aus dem Formular selbst gezogen (Name; Vorname).
 * Der Slug kann manuell einfach verändert werden (Klick darauf). Das ist von Relevanz, wenn der Permalink benutzt wird, denn da steht dann ggf. noch der alte Name, was verwirrend sein kann. 
