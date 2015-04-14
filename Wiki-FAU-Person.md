@@ -10,3 +10,4 @@ Das geht so:
 * Noch WICHTIGER als der Slug ist die ID der Seite. Um diese herauszufinden, klickt man auf den Permalink und setzt den Cursor ganz ans Ende. Dort steht dann mal eine Zahl. Diese ist die ID der Seite (Person). Man sieht sie auch in der URL oben auf der Seite selbst. 
 * ein SHORTCODE kann sowohl mit Slug als auch mit der ID verlässlich generiert werden, denn sowohl ID als auch SLUG werden immer auf der Seite angezeigt. Am sichersten ist die ID, denn diese wird NIE verändert, egal welche Änderung man an dem Formular vornimmt. Wie oben beschrieben, können sich Slug und Titel jedoch ändern. 
 * Der Shortcode sieht dann folgendermaßen aus: [person id="Id der Seite"] ODER [person slug="SLUG"] Ein Slug hat meist die Form "max-mustermann"
+* Der Shortcode kann so überall und in jedes beliebige Feld eingefügt werden. 
