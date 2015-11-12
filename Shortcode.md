@@ -1,1 +1,0 @@
-Die eingegebenen Personen können über den Shortcode **[univis id=""]** ausgegeben werden.
