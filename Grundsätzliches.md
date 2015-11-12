@@ -1,6 +1,4 @@
-Zunächst muss das dazugehörige und seit 13.4.2015 bereitgestellte **Plugin** installiert werden, falls noch nicht geschehen. 
-Das geht so: 
-1. fau-person-Plugin unter Plugins installieren und aktivieren
+Zunächst muss das **Plugin fau-person** unter Plugins installiert und aktiviert werden, falls noch nicht geschehen.    
 
 **Folgendes gilt es zu beachten:**
 * Wird einmal eine Person oder ein Formular erstellt, wird ein so genannter Slug generiert, ein Schnipsel aus dem Link, der dabei auch generiert wird. Das sieht man unter dem Titel in dem Link (auch Permalink genannt). Dieses Slug ist wichtig für den Shortcode, um einen Ansprechpartner auf einer Seite oder einem Beitrag o. ä. einzubinden. 
