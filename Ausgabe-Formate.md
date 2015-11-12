@@ -1,0 +1,1 @@
+Mit dem Shortcode-Parameter **format** können unterschiedliche Ausgaben generiert werden.
