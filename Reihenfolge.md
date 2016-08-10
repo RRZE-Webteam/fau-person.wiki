@@ -1,6 +1,6 @@
-# In der Sidebar (nach Abstimmung):    
+# In der Sidebar und für Widgets (nach Abstimmung):    
 
-Ich halte hiermit nach der Diskussion folgende Reihenfolge verbindlich für die Sidebar (und für Widgets) fest (das Bild (falls vorhanden) oben drüber):     
+Bild (falls vorhanden) oben drüber:     
 
 ![sidebar-reihenfolge](https://cloud.githubusercontent.com/assets/5851793/12484482/ca8512f0-c05a-11e5-9fa3-c8dc80fffb34.png)
 
