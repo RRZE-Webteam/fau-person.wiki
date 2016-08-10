@@ -1,4 +1,4 @@
-In der Sidebar (nach Abstimmung):    
+# In der Sidebar (nach Abstimmung):    
 
 Ich halte hiermit nach der Diskussion folgende Reihenfolge verbindlich für die Sidebar (und für Widgets) fest (das Bild (falls vorhanden) oben drüber):     
 
