@@ -1,6 +1,6 @@
 (nach Abstimmung festgelegt)    
 # In der Sidebar und für Widgets:    
-Anzeige in der Sidebar bei FAU-Themes über Metabox ** Auswahl Ansprechpartner ** oder mit Shortcode über ** format="sidebar" **    
+Anzeige in der Sidebar bei FAU-Themes über Metabox **Auswahl Ansprechpartner** oder mit Shortcode über **format="sidebar"**    
 Bild (falls vorhanden) oben drüber:     
 
 ![sidebar-reihenfolge](https://cloud.githubusercontent.com/assets/5851793/12484482/ca8512f0-c05a-11e5-9fa3-c8dc80fffb34.png)
