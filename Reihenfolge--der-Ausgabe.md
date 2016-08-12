@@ -1,3 +1,4 @@
+(nach Abstimmung festgelegt)    
 # In der Sidebar und für Widgets:    
 
 Bild (falls vorhanden) oben drüber:     
