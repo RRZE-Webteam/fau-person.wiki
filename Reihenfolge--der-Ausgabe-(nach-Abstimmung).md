@@ -1,4 +1,4 @@
-# In der Sidebar und für Widgets (nach Abstimmung):    
+# In der Sidebar und für Widgets:    
 
 Bild (falls vorhanden) oben drüber:     
 
